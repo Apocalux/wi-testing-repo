@@ -1,0 +1,1 @@
+Rename the helper scripts
