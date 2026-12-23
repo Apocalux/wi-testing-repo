@@ -1,0 +1,1 @@
+Tidy the contributing notes
